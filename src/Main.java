@@ -8,7 +8,7 @@ public class Main {
 
         boolean quit = false;
 
-        while(!quit){
+        do{
 
             displayItem(list);
 
@@ -31,6 +31,7 @@ public class Main {
 
             }
         }
+        while(!quit);
     }
 
     private static void addItem(Scanner in, ArrayList<String> list) {
